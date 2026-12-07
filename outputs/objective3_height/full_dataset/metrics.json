@@ -1,0 +1,29 @@
+{
+  "objective": "RGB-to-tree-height regression",
+  "dataset": "BIRCH-Trees Quebec Trees",
+  "target": "chm_p99_b10 (99th-percentile canopy height from LiDAR CHM), meters",
+  "device": "cpu",
+  "image_size": 128,
+  "best_epoch": 6,
+  "counts": {
+    "train": 13659,
+    "valid": 3749,
+    "test": 5525
+  },
+  "validation_at_best_epoch": {
+    "mae_m": 2.1607277393341064,
+    "rmse_m": 2.7059810161590576,
+    "r2": 0.6899474859237671
+  },
+  "test_metrics": {
+    "mae_m": 2.133732795715332,
+    "rmse_m": 2.6986968517303467,
+    "r2": 0.6424564123153687
+  },
+  "test_train_mean_baseline": {
+    "mae_m": 5.015975475311279,
+    "rmse_m": 5.902512550354004,
+    "r2": -0.7103879451751709
+  },
+  "limitation": "This run uses the configured deterministic subset caps. Set all --max-* values to 0 for full official splits."
+}

@@ -1,0 +1,77 @@
+{
+  "dataset": "BIRCH-Trees Quebec Trees",
+  "checkpoint": "C:\\Users\\hacks\\Documents\\Codex\\2026-11-26\\how-x20\\outputs\\objective3_height\\full_dataset\\best_height_model.pt",
+  "checkpoint_epoch": 6,
+  "target": "chm_p99_b10 (LiDAR CHM P99 height), meters",
+  "device": "cpu",
+  "test_count": 5525,
+  "model": {
+    "mae_m": 2.133732795715332,
+    "rmse_m": 2.6986968517303467,
+    "r2": 0.6424564123153687,
+    "mean_error_m_pred_minus_actual": 0.8397008180618286,
+    "median_absolute_error_m": 1.7689895629882812,
+    "p90_absolute_error_m": 4.397760391235352,
+    "within_1m_pct": 29.411764705882355,
+    "within_2m_pct": 55.47511312217195,
+    "within_3m_pct": 74.02714932126698,
+    "pearson_r": 0.823056643795788
+  },
+  "training_mean_baseline": {
+    "mae_m": 5.015975475311279,
+    "rmse_m": 5.902512550354004,
+    "r2": -0.7103879451751709,
+    "mean_error_m_pred_minus_actual": 3.8039727210998535,
+    "median_absolute_error_m": 4.831634521484375,
+    "p90_absolute_error_m": 9.290818214416504,
+    "within_1m_pct": 10.20814479638009,
+    "within_2m_pct": 20.434389140271495,
+    "within_3m_pct": 30.76923076923077,
+    "pearson_r": null
+  },
+  "height_bands": [
+    {
+      "height_band_m": "0-5",
+      "n": 316,
+      "mae_m": 2.920341968536377,
+      "rmse_m": 3.4500060081481934,
+      "mean_error_m_pred_minus_actual": 2.8719027042388916
+    },
+    {
+      "height_band_m": "5-10",
+      "n": 1997,
+      "mae_m": 2.25643253326416,
+      "rmse_m": 2.8251450061798096,
+      "mean_error_m_pred_minus_actual": 1.8630709648132324
+    },
+    {
+      "height_band_m": "10-15",
+      "n": 1971,
+      "mae_m": 1.8821754455566406,
+      "rmse_m": 2.35105299949646,
+      "mean_error_m_pred_minus_actual": 0.8028371930122375
+    },
+    {
+      "height_band_m": "15-20",
+      "n": 1012,
+      "mae_m": 1.841164231300354,
+      "rmse_m": 2.3573057651519775,
+      "mean_error_m_pred_minus_actual": -0.8018932938575745
+    },
+    {
+      "height_band_m": "20-25",
+      "n": 221,
+      "mae_m": 3.35982084274292,
+      "rmse_m": 4.115135669708252,
+      "mean_error_m_pred_minus_actual": -3.2361955642700195
+    },
+    {
+      "height_band_m": "25-30",
+      "n": 8,
+      "mae_m": 5.5504865646362305,
+      "rmse_m": 5.890374183654785,
+      "mean_error_m_pred_minus_actual": -5.5504865646362305
+    }
+  ],
+  "interpretation": "MAE and RMSE are in meters. Positive mean error means over-prediction; negative means under-prediction."
+}
